@@ -19,6 +19,15 @@ only be used locally.
     exampleHero_03.png
     exampleHero_04.png
   charsel.png           # optional - dedicated character-select art (falls back to frame 1)
+  
+  skins/				# optional - for additional character skins
+	<skinName>/
+	   sprites/			
+		  exampleHero_01.png
+		  exampleHero_02.png
+		  exampleHero_03.png
+		  exampleHero_04.png
+		charsel.png
 ```
 
 ## character.json
@@ -44,6 +53,11 @@ the base game's character data:
 | `exWeapons`, `exAccessories`, `hiddenWeapons` | Lists of weapon types to get the character to start with extra or hidden active/passive weapons. IDs can be found on https://vampire.survivors.wiki/                                                                                                                                                                              |
 | `addedArcanas`, `extraArcanas`                | Lists of arcana types the character will start with. Use the extra list to have the arcanas do not count towards the limit. IDs can be found on https://vampire.survivors.wiki/                                                                                                                                                                                  |
 | `addedSkillCards` | List os SkillCard types the character will start with (Survarot trigger skills).                                                                                                                                                                                                                                                  |
+| `bloodColor`                               | A hex color string to change the color of the particles emitted when receiving damage |
+| `ignoreWalls`                               | Set to true to ignore collision with walls |
+| `alwaysLoopWalkingAnimation`                               | Set to true to keep playing the walking animation even when standing still                                                                                                                                                                                                                                                                             |
+| `weakenStartingEvolution`                               | Set to true in case you want to add a whiff of balancing to characters starting with an evolved weapon (the weapon's base attack is reduced by 90%; it recovers 2% of its base attack every time the character levels up, therefore returning to normal when you hit level 46)  |
+
 
 ## Sprite naming convention
 

@@ -10,7 +10,26 @@
     "walkingFrames": 4,
     "walkFrameRate": 8,
 
-    "characterController": "CharacterControllerBatsBatsBats",
+    "characterController": "CharacterController",
+	
+    "skins": [
+      {
+        "name": "Default",
+        "spriteName": "exampleHero_01.png",
+        "walkingFrames": 4,
+        "unlocked": true
+      },
+      {
+        "name": "Alternate",
+        "suffix": "(Red)",
+        "spriteFolder": "red",
+        "spriteName": "exampleHero_01.png",
+        "walkingFrames": 4,
+        "walkFrameRate": 8,
+        "unlocked": true,
+        "startingWeapon": "BATTILIA2"
+      }
+    ],
 
     "maxHp":      100,
     "regen":      0,
@@ -38,6 +57,13 @@
     
     "price":      1,
     "isBought":   false,
+    "bloodColor": "0xff0000",
+	"autoSetBodyOffset": true,
+	
+	"ignoreWalls": true,
+	"alwaysLoopWalkingAnimation" : true,
+	
+	"weakenStartingEvolution": true,
     
     "onEveryLevelUp": {},
     
