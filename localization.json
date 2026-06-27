@@ -1,0 +1,14 @@
+{
+  "en": {
+    "prefix": "EN",
+    "charName": "Customello",
+    "surname": "il Bello",
+    "description": "An example local custom character."
+  },
+  "it": {
+    "prefix": "IT",
+    "charName": "Customello",
+    "surname": "il Bello",
+    "description": "Un personaggio locale di esempio."
+  }
+}
